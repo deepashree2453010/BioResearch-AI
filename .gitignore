@@ -1,0 +1,14 @@
+# Secrets and local environment
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Local user data / indexes
+data/*
+!data/.gitkeep
+*.sqlite3
+*.db
